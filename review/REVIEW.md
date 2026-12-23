@@ -1,5 +1,7 @@
 # Referee review: computer-assisted proof of Colton's conjecture (pi(n) <= 2T(n))
 
+> Note added 22 December 2026: this review was written by a second, separate session of the AI model that wrote the proof and the programs, not by a person. In this file "referee" and "independent reviewer" mean that session, and "the authors' code" means the first session's programs. This was not peer review.
+
 Referee: independent reviewer with fresh context, 2026-11-01. Nothing in `src/` was opened until the referee's own code (all in `review/`) had produced every number for items 1 to 4.
 
 Reviewed state (the README and `src/` changed while this review ran; the final state is what the verdict covers):
